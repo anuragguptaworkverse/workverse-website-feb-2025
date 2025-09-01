@@ -1,0 +1,15 @@
+/* Blue Button css*/
+.blue-button {
+    /* color: #fff !important;
+    border-radius: 20px !important;
+    width: 100%; */
+    /* background: rgb(113,191,188);
+    background: linear-gradient(354deg, rgba(113,191,188,1) 0%, rgba(53,142,185,1) 100%); */
+    /* padding-right: 5px !important;
+    font-size: 0.9rem !important;
+    text-transform: none !important; */
+}
+
+.blue-button-arrow{
+    padding-left: 10px;
+}

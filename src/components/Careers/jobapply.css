@@ -1,0 +1,142 @@
+.jobpost-jd-header,
+.jobpost-jd-text,
+.title-job-description-heading {
+    /* font-family: "century-gothic", sans-serif; */
+    font-weight: 400;
+
+    font-size: 1rem !important;
+    font-style: normal;
+    color: #fff;
+    line-height: 130%;
+}
+
+.jobpost-jd-text-detail {
+    /* font-family: "century-gothic", sans-serif; */
+    font-weight: 400;
+    line-height: 1.2;
+    font-size: 1rem !important;
+    font-style: normal;
+    color: #fff;
+}
+
+.jobpost-main-header {
+    /* font-family: "century-gothic", sans-serif; */
+    font-weight: 600;
+    font-style: normal;
+    color: #fff;
+    font-size: 1.2rem !important;
+}
+
+.jobpost-jd-text-detail u {
+    font-weight: 900;
+}
+
+.jobpost-jd-text-detail ul {
+    font-size: 1.2rem;
+}
+
+.jobpost-jd-header {
+    font-weight: 900;
+    font-size: 1.2rem;
+}
+
+/* .jobpost-jd-text-detail {
+    font-size: 1.2rem;
+} */
+
+
+.jobpost-jd-content {
+    font-weight: 400;
+}
+
+.jobpost-jd-container {
+    width: 40%;
+    margin: 0 auto;
+}
+
+.jobpost-jd-wrapper {
+    padding: 12px 0;
+}
+
+
+.jobpost-jd-innerwrapper {
+    padding: 0 0 14px 0;
+}
+
+.jobpost-jd-innerwrapper:nth-child(2) {
+    padding-top: 14px;
+}
+
+.jobpost-jd-heading {
+    padding-bottom: 12px;
+}
+
+.appbar-jobpost {
+    background-color: var(--highlight-blue-color);
+}
+
+.title-job-description {}
+
+.title-job-description-heading {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.css-60scuh-MuiFormLabel-root.Mui-focused {
+    color: #fff !important;
+}
+
+.error-text {
+    /* font-family: "century-gothic", sans-serif; */
+    font-weight: 400;
+    margin-top: 4px;
+    font-style: normal;
+    color: #ce0000;
+    font-size: 12px;
+}
+
+
+.jd-about {
+    margin: 20px 0
+}
+
+.jd-about:nth-child(1) {
+    margin-top: 0;
+}
+
+
+.jd-about:nth-child(5) {
+    margin-bottom: 0px;
+}
+
+
+@media only screen and (max-width: 1300px) {
+    .jobpost-jd-container {
+        width: 70%;
+        margin: 0 auto;
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .jobpost-jd-container {
+        width: 70%;
+        margin: 0 auto;
+    }
+}
+
+
+@media only screen and (max-width: 900px) {
+    .jobpost-jd-container {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .jobpost-jd-container {
+        width: 95%;
+        margin: 0 auto;
+    }
+}

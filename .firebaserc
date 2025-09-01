@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "xbsl-prod"
+  },
+  "targets": {
+    "xbsl-prod": {
+      "hosting": {
+        "workverse": [
+          "workverse"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
